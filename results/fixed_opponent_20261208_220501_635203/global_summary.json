@@ -1,0 +1,6 @@
+{
+    "total_experiments": 35,
+    "successful_experiments": 32,
+    "success_rate": 0.9142857142857143,
+    "mean_mae": 1.9840873224645184
+}

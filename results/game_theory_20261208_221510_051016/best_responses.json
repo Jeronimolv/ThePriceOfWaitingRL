@@ -1,0 +1,52 @@
+[
+    {
+        "opponent_bid": 2,
+        "optimal_bids": [
+            8
+        ],
+        "expected_reward": 1.6
+    },
+    {
+        "opponent_bid": 3,
+        "optimal_bids": [
+            2,
+            8
+        ],
+        "expected_reward": 1.6
+    },
+    {
+        "opponent_bid": 4,
+        "optimal_bids": [
+            3
+        ],
+        "expected_reward": 2.4000000000000004
+    },
+    {
+        "opponent_bid": 5,
+        "optimal_bids": [
+            4
+        ],
+        "expected_reward": 3.2
+    },
+    {
+        "opponent_bid": 6,
+        "optimal_bids": [
+            5
+        ],
+        "expected_reward": 4.0
+    },
+    {
+        "opponent_bid": 7,
+        "optimal_bids": [
+            6
+        ],
+        "expected_reward": 4.800000000000001
+    },
+    {
+        "opponent_bid": 8,
+        "optimal_bids": [
+            7
+        ],
+        "expected_reward": 5.6000000000000005
+    }
+]

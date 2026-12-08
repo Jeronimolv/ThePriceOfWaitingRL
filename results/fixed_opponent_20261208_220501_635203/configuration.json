@@ -1,0 +1,36 @@
+{
+    "experiment": "Fixed opponent validation",
+    "description": "Comparison between learned and theoretically optimal bidding strategies against stationary opponents",
+    "seeds": [
+        42,
+        100,
+        200,
+        300,
+        400
+    ],
+    "actions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "n_workers": 2,
+    "n_states_used": 1,
+    "bankruptcy_enabled": false,
+    "initial_savings": [
+        30,
+        30
+    ],
+    "allocation_q": 0.25,
+    "daily_expense": 1,
+    "alpha": 0.1,
+    "gamma": 0.95,
+    "epsilon": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.995,
+    "n_episodes": 10000,
+    "max_days": 30
+}

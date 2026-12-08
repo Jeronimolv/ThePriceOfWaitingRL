@@ -1,0 +1,8 @@
+{
+    "n_combinations": 49,
+    "trials_per_combination": 10000,
+    "total_trials": 490000,
+    "mean_absolute_error": 0.014179591836734682,
+    "maximum_absolute_error": 0.09839999999999982,
+    "rmse": 0.020929902444266922
+}

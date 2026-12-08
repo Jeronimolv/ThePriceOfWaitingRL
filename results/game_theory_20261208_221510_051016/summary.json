@@ -1,0 +1,9 @@
+{
+    "pure_equilibria_found": 0,
+    "symmetric_mixed_equilibria_found": 4,
+    "limitations": [
+        "Static market without financial constraints",
+        "Only symmetric mixed equilibria were searched",
+        "Singular support systems were skipped"
+    ]
+}
