@@ -3,14 +3,24 @@ import config
 
 class LaborMarket:
 
-    def __init__(self, seed=None):
-        self.n_workers = config.N_WORKERS
+    def __init__(self, seed=None, initial_savings=None, n_workers=None):
+        self.n_workers = (config.N_WORKERS if n_workers is None else n_workers)
         self.max_days = config.MAX_DAYS
         self.expense = config.DAILY_EXPENSE
         self.actions = config.ACTIONS
         self.q = config.ALLOCATION_Q
 
-        self.initial_savings = np.array(config.INITIAL_SAVINGS)
+        #self.initial_savings = np.array(config.INITIAL_SAVINGS if initial_savings is None else initial_savings, dtype=float)
+
+        if initial_savings is None:
+            if self.n_workers == config.N_WORKERS:
+                initial_savings = config.INITIAL_SAVINGS
+            else:
+                initial_savings = [5] * self.n_workers
+
+        self.initial_savings = np.array(initial_savings, dtype=float)
+
+        assert len(self.initial_savings) == self.n_workers
 
         self.rng = np.random.default_rng(seed)
 
@@ -23,7 +33,6 @@ class LaborMarket:
         return self.get_states()
 
     def get_state(self, balance):
-
         if balance < 0:
             return -1 #"dead"
 
@@ -53,27 +62,23 @@ class LaborMarket:
         return probabilities
 
     def get_win_probabilities(self, bids):
+        bids = np.asarray(bids)
 
-        bids = np.array(bids)
-
-        rank_probs = self.get_rank_probabilities()
-
+        rank_probabilities = self.get_rank_probabilities()
         probabilities = np.zeros(self.n_workers)
+        sorted_bids = np.unique(bids)
+        rank = 0
 
-        position = 0
+        for bid in sorted_bids:
+            tied_workers = np.flatnonzero(bids == bid)
 
-        for bid in np.unique(bids):
+            n_tied = len(tied_workers)
 
-            workers = np.where(bids == bid)[0]
+            probability = np.mean(rank_probabilities[rank:rank + n_tied])
 
-            n_tied = len(workers)
+            probabilities[tied_workers] = probability
 
-            probability = rank_probs[position:position + n_tied].mean()
-
-            probabilities[workers] = probability
-
-            position =+ n_tied
-        
+            rank += n_tied
         return probabilities
 
     def step(self, actions):

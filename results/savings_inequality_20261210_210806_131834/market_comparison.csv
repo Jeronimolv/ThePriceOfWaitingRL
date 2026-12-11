@@ -1,0 +1,4 @@
+scenario,seed,initial_savings,total_rounds,average_bid,average_payment,average_episode_length,bankruptcy_rate,run_id
+equal_savings,42,"[5, 5]",288731,4.578491744911354,4.053264110885219,28.8731,0.0569,equal_savings_20261210_210806_131989
+unequal_savings,42,"[2, 8]",281167,4.5567456351563305,4.013788958163653,28.1167,0.0851,unequal_savings_20261210_210813_091095
+unequal_reversed,42,"[8, 2]",283467,4.62104759989699,4.078016135917055,28.3467,0.0742,unequal_reversed_20261210_210819_663525

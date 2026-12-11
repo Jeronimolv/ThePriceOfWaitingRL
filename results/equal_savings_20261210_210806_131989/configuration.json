@@ -1,0 +1,32 @@
+{
+    "experiment": "equal_savings",
+    "initial_savings": [
+        5,
+        5
+    ],
+    "n_workers": 2,
+    "max_days": 30,
+    "daily_expense": 1,
+    "actions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "allocation_q": 0.25,
+    "n_states": 13,
+    "n_episodes": 10000,
+    "alpha": 0.1,
+    "gamma": 0.95,
+    "epsilon": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.995,
+    "environment_seed": 42,
+    "worker_seeds": [
+        100,
+        101
+    ]
+}

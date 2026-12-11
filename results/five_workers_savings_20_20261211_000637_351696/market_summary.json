@@ -1,0 +1,20 @@
+{
+    "scenario": "five_workers_savings_20",
+    "seed": 42,
+    "n_workers": 5,
+    "initial_savings": [
+        20,
+        20,
+        20,
+        20,
+        20
+    ],
+    "total_rounds": 254601,
+    "average_bid": 2.616853036712346,
+    "average_payment": 2.0288019292932864,
+    "average_reward_per_worker": 0.40576038585865726,
+    "average_episode_length": 25.4601,
+    "bankruptcy_rate": 0.9467,
+    "average_individual_bankruptcy_rate": 0.21428000000000003,
+    "average_daily_savings_change": -2.9711980707067136
+}

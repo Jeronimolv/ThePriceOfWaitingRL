@@ -1,0 +1,8 @@
+{
+    "total_episodes": 10000,
+    "total_days": 124259,
+    "average_bid": 2.7136287035891526,
+    "average_payment": 2.03080385192379,
+    "average_episode_length": 12.4259,
+    "bankruptcy_rate": 1.0
+}

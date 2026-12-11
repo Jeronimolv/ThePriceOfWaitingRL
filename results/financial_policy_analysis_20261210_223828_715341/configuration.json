@@ -1,0 +1,50 @@
+{
+    "source_runs": {
+        "equal_savings": {
+            "run_id": "equal_savings_20261210_210806_131989",
+            "savings": [
+                5,
+                5
+            ]
+        },
+        "unequal_savings": {
+            "run_id": "unequal_savings_20261210_210813_091095",
+            "savings": [
+                2,
+                8
+            ]
+        },
+        "unequal_reversed": {
+            "run_id": "unequal_reversed_20261210_210819_663525",
+            "savings": [
+                8,
+                2
+            ]
+        }
+    },
+    "epsilon": 0.05,
+    "actions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "state_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9-12",
+        "13-20",
+        "21-30",
+        "31+"
+    ]
+}

@@ -1,0 +1,1250 @@
+[
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 564,
+        "historical_average_bid": 4.23758865248227,
+        "state": 0,
+        "savings": "0",
+        "greedy_bids": [
+            6
+        ],
+        "expected_bid": 5.949999999999999,
+        "max_q": 17.682803126135383,
+        "q_gap": 3.435125848048237
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 736,
+        "historical_average_bid": 7.792119565217392,
+        "state": 1,
+        "savings": "1",
+        "greedy_bids": [
+            8
+        ],
+        "expected_bid": 7.85,
+        "max_q": 25.87818960554425,
+        "q_gap": 9.664898063473654
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 1593,
+        "historical_average_bid": 3.9667294413057124,
+        "state": 2,
+        "savings": "2",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 35.63838688839093,
+        "q_gap": 6.451906074295266
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 4916,
+        "historical_average_bid": 2.9959316517493897,
+        "state": 3,
+        "savings": "3",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 41.245470456922426,
+        "q_gap": 6.7303021147562205
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 12340,
+        "historical_average_bid": 3.322042139384117,
+        "state": 4,
+        "savings": "4",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 42.312741115101666,
+        "q_gap": 4.7952348941787335
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 22629,
+        "historical_average_bid": 4.1444606478412656,
+        "state": 5,
+        "savings": "5",
+        "greedy_bids": [
+            6
+        ],
+        "expected_bid": 5.949999999999999,
+        "max_q": 41.63309461258208,
+        "q_gap": 2.1567075476522035
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 10597,
+        "historical_average_bid": 4.320751155987543,
+        "state": 6,
+        "savings": "6",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 43.41722110129569,
+        "q_gap": 3.511070004753222
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 9471,
+        "historical_average_bid": 3.980466687783761,
+        "state": 7,
+        "savings": "7",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 44.13184587221253,
+        "q_gap": 3.221880539450872
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 11841,
+        "historical_average_bid": 3.721476226670045,
+        "state": 8,
+        "savings": "8",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 43.23447508020512,
+        "q_gap": 3.987687890300151
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 41774,
+        "historical_average_bid": 4.251998850959927,
+        "state": 9,
+        "savings": "9-12",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 42.927198638181096,
+        "q_gap": 0.240901274052284
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 66331,
+        "historical_average_bid": 4.874417693084681,
+        "state": 10,
+        "savings": "13-20",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 42.52903978766613,
+        "q_gap": 0.9865907317360083
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 55205,
+        "historical_average_bid": 4.702074087492075,
+        "state": 11,
+        "savings": "21-30",
+        "greedy_bids": [
+            5
+        ],
+        "expected_bid": 4.999999999999999,
+        "max_q": 45.1372539831149,
+        "q_gap": 0.7498002083938786
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 0,
+        "initial_savings": 5,
+        "visits": 50734,
+        "historical_average_bid": 5.172034533054756,
+        "state": 12,
+        "savings": "31+",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 51.24365762395218,
+        "q_gap": 5.7697988155263005
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 778,
+        "historical_average_bid": 3.5848329048843186,
+        "state": 0,
+        "savings": "0",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 17.891506466247087,
+        "q_gap": 5.412520701045668
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 1387,
+        "historical_average_bid": 4.798846431146359,
+        "state": 1,
+        "savings": "1",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 34.045009330677466,
+        "q_gap": 7.532592617064008
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 2651,
+        "historical_average_bid": 4.968691059977367,
+        "state": 2,
+        "savings": "2",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 37.83930260538969,
+        "q_gap": 5.5181834349422445
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 4573,
+        "historical_average_bid": 4.324076098841023,
+        "state": 3,
+        "savings": "3",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 40.076696998068954,
+        "q_gap": 3.5553010967180825
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 10700,
+        "historical_average_bid": 3.588785046728972,
+        "state": 4,
+        "savings": "4",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 40.410146658950424,
+        "q_gap": 0.640212963797822
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 19383,
+        "historical_average_bid": 3.992261259866894,
+        "state": 5,
+        "savings": "5",
+        "greedy_bids": [
+            6
+        ],
+        "expected_bid": 5.949999999999999,
+        "max_q": 41.603949711236666,
+        "q_gap": 2.545856285914283
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 13297,
+        "historical_average_bid": 4.173121756787245,
+        "state": 6,
+        "savings": "6",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 42.8036420823195,
+        "q_gap": 4.864134209227359
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 9018,
+        "historical_average_bid": 3.8753603903304503,
+        "state": 7,
+        "savings": "7",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 44.633139859630795,
+        "q_gap": 5.375306292328304
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 12115,
+        "historical_average_bid": 3.6018159306644657,
+        "state": 8,
+        "savings": "8",
+        "greedy_bids": [
+            7
+        ],
+        "expected_bid": 6.8999999999999995,
+        "max_q": 42.96331780558322,
+        "q_gap": 2.7093056548577508
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 45078,
+        "historical_average_bid": 4.327188428945384,
+        "state": 9,
+        "savings": "9-12",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 44.90890413760344,
+        "q_gap": 1.3232383580770488
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 66011,
+        "historical_average_bid": 5.043356410295254,
+        "state": 10,
+        "savings": "13-20",
+        "greedy_bids": [
+            8
+        ],
+        "expected_bid": 7.85,
+        "max_q": 46.055243875251335,
+        "q_gap": 2.565633599543844
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 55504,
+        "historical_average_bid": 4.8943139233208415,
+        "state": 11,
+        "savings": "21-30",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 44.27873099922558,
+        "q_gap": 0.028620270774673884
+    },
+    {
+        "scenario": "equal_savings",
+        "run_id": "equal_savings_20261210_210806_131989",
+        "worker": 1,
+        "initial_savings": 5,
+        "visits": 48236,
+        "historical_average_bid": 4.925760842524256,
+        "state": 12,
+        "savings": "31+",
+        "greedy_bids": [
+            5
+        ],
+        "expected_bid": 4.999999999999999,
+        "max_q": 48.4384435597366,
+        "q_gap": 0.5455918193569573
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 2529,
+        "historical_average_bid": 2.9549228944246737,
+        "state": 0,
+        "savings": "0",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 21.41774663813871,
+        "q_gap": 0.5330907219926075
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 8762,
+        "historical_average_bid": 3.0455375485049077,
+        "state": 1,
+        "savings": "1",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 38.39466015215372,
+        "q_gap": 2.0706477685298523
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 18260,
+        "historical_average_bid": 3.6898138006571743,
+        "state": 2,
+        "savings": "2",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 43.10630689708297,
+        "q_gap": 1.3136958818217295
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 10604,
+        "historical_average_bid": 3.9776499434175783,
+        "state": 3,
+        "savings": "3",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 44.71877629652833,
+        "q_gap": 0.5873184143052796
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 11744,
+        "historical_average_bid": 3.6116314713896456,
+        "state": 4,
+        "savings": "4",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 45.3302320116094,
+        "q_gap": 0.754049252395987
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 10263,
+        "historical_average_bid": 4.424632173828315,
+        "state": 5,
+        "savings": "5",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 46.77465794563283,
+        "q_gap": 1.4116744680393722
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 10530,
+        "historical_average_bid": 4.177872744539411,
+        "state": 6,
+        "savings": "6",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 46.246539011073665,
+        "q_gap": 0.2830669886091641
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 8082,
+        "historical_average_bid": 4.344469190794358,
+        "state": 7,
+        "savings": "7",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 46.7066786473634,
+        "q_gap": 0.425984092428358
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 9073,
+        "historical_average_bid": 3.895403945773173,
+        "state": 8,
+        "savings": "8",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 46.975148319242756,
+        "q_gap": 0.08433664568971722
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 33375,
+        "historical_average_bid": 4.185917602996255,
+        "state": 9,
+        "savings": "9-12",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 48.5122913667512,
+        "q_gap": 0.8775439577818744
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 58223,
+        "historical_average_bid": 4.4762035621661544,
+        "state": 10,
+        "savings": "13-20",
+        "greedy_bids": [
+            8
+        ],
+        "expected_bid": 7.85,
+        "max_q": 50.3406888215494,
+        "q_gap": 3.1040677885274093
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 51080,
+        "historical_average_bid": 4.747729052466719,
+        "state": 11,
+        "savings": "21-30",
+        "greedy_bids": [
+            7
+        ],
+        "expected_bid": 6.8999999999999995,
+        "max_q": 52.08638434358775,
+        "q_gap": 2.8636624595154743
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 0,
+        "initial_savings": 2,
+        "visits": 48642,
+        "historical_average_bid": 4.930060441593684,
+        "state": 12,
+        "savings": "31+",
+        "greedy_bids": [
+            7
+        ],
+        "expected_bid": 6.8999999999999995,
+        "max_q": 53.61930970379204,
+        "q_gap": 0.5301711158251905
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 522,
+        "historical_average_bid": 2.128352490421456,
+        "state": 0,
+        "savings": "0",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 12.473639233631156,
+        "q_gap": 9.387282896474304
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 689,
+        "historical_average_bid": 7.8417997097242385,
+        "state": 1,
+        "savings": "1",
+        "greedy_bids": [
+            8
+        ],
+        "expected_bid": 7.85,
+        "max_q": 23.701558798670177,
+        "q_gap": 8.523404720840226
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 1010,
+        "historical_average_bid": 3.130693069306931,
+        "state": 2,
+        "savings": "2",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 29.579385787449134,
+        "q_gap": 9.633425542756587
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 1297,
+        "historical_average_bid": 7.810331534309946,
+        "state": 3,
+        "savings": "3",
+        "greedy_bids": [
+            8
+        ],
+        "expected_bid": 7.85,
+        "max_q": 36.361527795399645,
+        "q_gap": 8.84970493443927
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 1818,
+        "historical_average_bid": 5.933993399339934,
+        "state": 4,
+        "savings": "4",
+        "greedy_bids": [
+            6
+        ],
+        "expected_bid": 5.949999999999999,
+        "max_q": 34.476895525329915,
+        "q_gap": 2.915180683632318
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 3074,
+        "historical_average_bid": 3.3272608978529603,
+        "state": 5,
+        "savings": "5",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 39.79399090726025,
+        "q_gap": 3.652134047138965
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 6110,
+        "historical_average_bid": 3.9801963993453353,
+        "state": 6,
+        "savings": "6",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 40.96706412923771,
+        "q_gap": 3.302161007080109
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 13812,
+        "historical_average_bid": 3.8482479003764842,
+        "state": 7,
+        "savings": "7",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 40.2363338139894,
+        "q_gap": 2.172425303227996
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 24963,
+        "historical_average_bid": 3.9913071345591473,
+        "state": 8,
+        "savings": "8",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 40.64925306541845,
+        "q_gap": 2.0542894588740452
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 48826,
+        "historical_average_bid": 4.995186990537828,
+        "state": 9,
+        "savings": "9-12",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 42.854712493143786,
+        "q_gap": 1.1064463498961032
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 72049,
+        "historical_average_bid": 5.166331246790379,
+        "state": 10,
+        "savings": "13-20",
+        "greedy_bids": [
+            7
+        ],
+        "expected_bid": 6.8999999999999995,
+        "max_q": 45.07728888030096,
+        "q_gap": 3.539649175386181
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 58000,
+        "historical_average_bid": 4.594620689655172,
+        "state": 11,
+        "savings": "21-30",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 47.44109756592796,
+        "q_gap": 1.80913618712151
+    },
+    {
+        "scenario": "unequal_savings",
+        "run_id": "unequal_savings_20261210_210813_091095",
+        "worker": 1,
+        "initial_savings": 8,
+        "visits": 48997,
+        "historical_average_bid": 4.760332265240729,
+        "state": 12,
+        "savings": "31+",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 50.000646191873315,
+        "q_gap": 1.6528841600077726
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 282,
+        "historical_average_bid": 3.049645390070922,
+        "state": 0,
+        "savings": "0",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 29.236368926670746,
+        "q_gap": 19.967139860497653
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 510,
+        "historical_average_bid": 4.050980392156863,
+        "state": 1,
+        "savings": "1",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 31.872379219109423,
+        "q_gap": 18.356909191282053
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 990,
+        "historical_average_bid": 4.05959595959596,
+        "state": 2,
+        "savings": "2",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 36.080046907895465,
+        "q_gap": 14.672943450894145
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 1275,
+        "historical_average_bid": 4.99764705882353,
+        "state": 3,
+        "savings": "3",
+        "greedy_bids": [
+            5
+        ],
+        "expected_bid": 4.999999999999999,
+        "max_q": 36.62885675856629,
+        "q_gap": 11.1937820914541
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 1814,
+        "historical_average_bid": 5.943219404630651,
+        "state": 4,
+        "savings": "4",
+        "greedy_bids": [
+            6
+        ],
+        "expected_bid": 5.949999999999999,
+        "max_q": 35.97479706623441,
+        "q_gap": 6.026947578743723
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 4410,
+        "historical_average_bid": 3.2936507936507935,
+        "state": 5,
+        "savings": "5",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 39.64065189484076,
+        "q_gap": 4.281085392193745
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 7132,
+        "historical_average_bid": 4.791503084688727,
+        "state": 6,
+        "savings": "6",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 39.96566433274646,
+        "q_gap": 3.1544798585292284
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 15512,
+        "historical_average_bid": 3.8541774110366167,
+        "state": 7,
+        "savings": "7",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 40.426338032522246,
+        "q_gap": 2.125852538657277
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 21771,
+        "historical_average_bid": 4.678471360984796,
+        "state": 8,
+        "savings": "8",
+        "greedy_bids": [
+            6
+        ],
+        "expected_bid": 5.949999999999999,
+        "max_q": 41.97797846694542,
+        "q_gap": 3.139394401167557
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 45023,
+        "historical_average_bid": 4.899495813251005,
+        "state": 9,
+        "savings": "9-12",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 42.24823138503468,
+        "q_gap": 2.953291813072063
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 74329,
+        "historical_average_bid": 5.19564369223318,
+        "state": 10,
+        "savings": "13-20",
+        "greedy_bids": [
+            6
+        ],
+        "expected_bid": 5.949999999999999,
+        "max_q": 44.192236517568624,
+        "q_gap": 5.277002863521012
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 59039,
+        "historical_average_bid": 4.760615864089839,
+        "state": 11,
+        "savings": "21-30",
+        "greedy_bids": [
+            5
+        ],
+        "expected_bid": 4.999999999999999,
+        "max_q": 46.722570996774465,
+        "q_gap": 6.063404165694557
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 0,
+        "initial_savings": 8,
+        "visits": 51380,
+        "historical_average_bid": 4.853736862592449,
+        "state": 12,
+        "savings": "31+",
+        "greedy_bids": [
+            5
+        ],
+        "expected_bid": 4.999999999999999,
+        "max_q": 47.87440858710467,
+        "q_gap": 4.583158518430409
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 2392,
+        "historical_average_bid": 2.557274247491639,
+        "state": 0,
+        "savings": "0",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 33.895957964063896,
+        "q_gap": 11.96921966468436
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 7769,
+        "historical_average_bid": 3.1172609087398637,
+        "state": 1,
+        "savings": "1",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 44.03098094581175,
+        "q_gap": 6.511155768374003
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 17312,
+        "historical_average_bid": 3.2401224584103514,
+        "state": 2,
+        "savings": "2",
+        "greedy_bids": [
+            6
+        ],
+        "expected_bid": 5.949999999999999,
+        "max_q": 46.809333976350516,
+        "q_gap": 5.379010982309659
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 13796,
+        "historical_average_bid": 3.6795447955929257,
+        "state": 3,
+        "savings": "3",
+        "greedy_bids": [
+            5
+        ],
+        "expected_bid": 4.999999999999999,
+        "max_q": 47.47216486399824,
+        "q_gap": 4.822576392146431
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 12552,
+        "historical_average_bid": 4.300987890376036,
+        "state": 4,
+        "savings": "4",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 47.88263467995419,
+        "q_gap": 6.163349172694282
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 10507,
+        "historical_average_bid": 4.9041591320072335,
+        "state": 5,
+        "savings": "5",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 47.82256938380585,
+        "q_gap": 5.313289917145177
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 8831,
+        "historical_average_bid": 4.235533914618956,
+        "state": 6,
+        "savings": "6",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 49.16480430203358,
+        "q_gap": 5.636326648470053
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 7631,
+        "historical_average_bid": 4.619578036954527,
+        "state": 7,
+        "savings": "7",
+        "greedy_bids": [
+            7
+        ],
+        "expected_bid": 6.8999999999999995,
+        "max_q": 49.39390175213883,
+        "q_gap": 0.1358596189769159
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 8313,
+        "historical_average_bid": 3.5261638397690365,
+        "state": 8,
+        "savings": "8",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 49.61374264285983,
+        "q_gap": 4.927044955541476
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 33333,
+        "historical_average_bid": 4.328263282632826,
+        "state": 9,
+        "savings": "9-12",
+        "greedy_bids": [
+            3
+        ],
+        "expected_bid": 3.099999999999999,
+        "max_q": 50.695157440007506,
+        "q_gap": 1.7418961250219454
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 56235,
+        "historical_average_bid": 4.394434071307904,
+        "state": 10,
+        "savings": "13-20",
+        "greedy_bids": [
+            6
+        ],
+        "expected_bid": 5.949999999999999,
+        "max_q": 51.2169476821018,
+        "q_gap": 1.616604564795452
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 51137,
+        "historical_average_bid": 4.713808005944815,
+        "state": 11,
+        "savings": "21-30",
+        "greedy_bids": [
+            4
+        ],
+        "expected_bid": 4.049999999999999,
+        "max_q": 56.78995855450747,
+        "q_gap": 5.883568224406353
+    },
+    {
+        "scenario": "unequal_reversed",
+        "run_id": "unequal_reversed_20261210_210819_663525",
+        "worker": 1,
+        "initial_savings": 2,
+        "visits": 53659,
+        "historical_average_bid": 5.051324102200936,
+        "state": 12,
+        "savings": "31+",
+        "greedy_bids": [
+            2
+        ],
+        "expected_bid": 2.1499999999999995,
+        "max_q": 54.42086278261585,
+        "q_gap": 0.020563119518364203
+    }
+]

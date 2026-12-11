@@ -1,0 +1,98 @@
+[
+    {
+        "run_id": "two_workers_20261210_235247_846006",
+        "market": {
+            "scenario": "two_workers",
+            "seed": 42,
+            "n_workers": 2,
+            "initial_savings": [
+                5,
+                5
+            ],
+            "total_rounds": 288731,
+            "average_bid": 4.578491744911354,
+            "average_payment": 4.053264110885219,
+            "average_reward_per_worker": 2.0266320554426094,
+            "average_episode_length": 28.8731,
+            "bankruptcy_rate": 0.0569,
+            "average_individual_bankruptcy_rate": 0.02845,
+            "average_daily_savings_change": 2.0532641108852188
+        },
+        "workers": [
+            {
+                "worker": 0,
+                "average_bid": 4.552427692211782,
+                "average_reward": 2.0409585392631895,
+                "win_rate": 0.5051726347361385,
+                "bankruptcy_rate": 0.0269
+            },
+            {
+                "worker": 1,
+                "average_bid": 4.604555797610925,
+                "average_reward": 2.012305571622029,
+                "win_rate": 0.4948273652638615,
+                "bankruptcy_rate": 0.03
+            }
+        ]
+    },
+    {
+        "run_id": "five_workers_20261210_235255_040701",
+        "market": {
+            "scenario": "five_workers",
+            "seed": 42,
+            "n_workers": 5,
+            "initial_savings": [
+                5,
+                5,
+                5,
+                5,
+                5
+            ],
+            "total_rounds": 62382,
+            "average_bid": 2.6900868840370618,
+            "average_payment": 2.0286621140713668,
+            "average_reward_per_worker": 0.40573242281427335,
+            "average_episode_length": 6.2382,
+            "bankruptcy_rate": 1.0,
+            "average_individual_bankruptcy_rate": 0.31317999999999996,
+            "average_daily_savings_change": -2.9713378859286332
+        },
+        "workers": [
+            {
+                "worker": 0,
+                "average_bid": 2.6906479433169825,
+                "average_reward": 0.4013337180596967,
+                "win_rate": 0.1977333205091212,
+                "bankruptcy_rate": 0.3325
+            },
+            {
+                "worker": 1,
+                "average_bid": 2.6697124170433777,
+                "average_reward": 0.4067840082074958,
+                "win_rate": 0.20045846558302075,
+                "bankruptcy_rate": 0.3029
+            },
+            {
+                "worker": 2,
+                "average_bid": 2.5665256003334296,
+                "average_reward": 0.4195921900548235,
+                "win_rate": 0.20704690455580135,
+                "bankruptcy_rate": 0.297
+            },
+            {
+                "worker": 3,
+                "average_bid": 2.7278060979128593,
+                "average_reward": 0.4098137283190664,
+                "win_rate": 0.20231797633932866,
+                "bankruptcy_rate": 0.3063
+            },
+            {
+                "worker": 4,
+                "average_bid": 2.7957423615786605,
+                "average_reward": 0.39113846943028435,
+                "win_rate": 0.19244333301272804,
+                "bankruptcy_rate": 0.3272
+            }
+        ]
+    }
+]

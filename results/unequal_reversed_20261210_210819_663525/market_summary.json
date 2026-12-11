@@ -1,0 +1,13 @@
+{
+    "scenario": "unequal_reversed",
+    "seed": 42,
+    "initial_savings": [
+        8,
+        2
+    ],
+    "total_rounds": 283467,
+    "average_bid": 4.62104759989699,
+    "average_payment": 4.078016135917055,
+    "average_episode_length": 28.3467,
+    "bankruptcy_rate": 0.0742
+}

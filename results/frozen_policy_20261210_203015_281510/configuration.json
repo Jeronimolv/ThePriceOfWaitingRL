@@ -1,0 +1,26 @@
+{
+    "experiment": "Frozen policy evaluation",
+    "source_run": "static_multi_agent_market_20261208_230742_317160",
+    "actions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "epsilon_values": [
+        0.0,
+        0.05
+    ],
+    "learning_enabled": false,
+    "financial_constraints": false,
+    "n_episodes": 1000,
+    "max_days": 30,
+    "environment_seed": 500,
+    "worker_seeds": [
+        558,
+        559
+    ]
+}

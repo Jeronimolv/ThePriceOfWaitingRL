@@ -3,10 +3,9 @@ import config
 
 
 class Metrics:
-
-    def __init__(self):
-
-        self.visits = np.zeros( (config.N_WORKERS, config.N_STATES, len(config.ACTIONS)), dtype=int)
+    def __init__(self, n_workers=None):
+        self.n_workers = (config.N_WORKERS if n_workers is None else n_workers)
+        self.visits = np.zeros( (self.n_workers, config.N_STATES, len(config.ACTIONS)), dtype=int)
         self.average_bids = []
         self.average_payments = []
         self.episode_rewards = []

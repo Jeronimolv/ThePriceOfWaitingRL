@@ -1,0 +1,4 @@
+scenario,seed,n_workers,initial_savings,total_rounds,average_bid,average_payment,average_reward_per_worker,average_episode_length,bankruptcy_rate,average_individual_bankruptcy_rate,average_daily_savings_change,run_id
+two_workers_savings_20,42,2,"[20, 20]",300000,4.967286666666666,4.493693333333334,2.246846666666667,30.0,0.0,0.0,2.4936933333333338,two_workers_savings_20_20261211_000625_201839
+five_workers_savings_10,42,5,"[10, 10, 10, 10, 10]",124259,2.7138460795596293,2.03169991710862,0.40633998342172395,12.4259,1.0,0.2593,-2.96830008289138,five_workers_savings_10_20261211_000632_432248
+five_workers_savings_20,42,5,"[20, 20, 20, 20, 20]",254601,2.616853036712346,2.0288019292932864,0.40576038585865726,25.4601,0.9467,0.21428000000000003,-2.9711980707067136,five_workers_savings_20_20261211_000637_351696
