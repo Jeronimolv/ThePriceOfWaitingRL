@@ -1,0 +1,80 @@
+{
+    "experiment": "Financial robustness analysis",
+    "test_mode": false,
+    "seeds": [
+        42,
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+    ],
+    "scenarios": [
+        {
+            "name": "equal_savings",
+            "type": "savings",
+            "savings": [
+                5,
+                5
+            ]
+        },
+        {
+            "name": "unequal_savings",
+            "type": "savings",
+            "savings": [
+                2,
+                8
+            ]
+        },
+        {
+            "name": "unequal_reversed",
+            "type": "savings",
+            "savings": [
+                8,
+                2
+            ]
+        },
+        {
+            "name": "five_workers_savings_5",
+            "type": "competition",
+            "n_workers": 5,
+            "savings": 5
+        },
+        {
+            "name": "five_workers_savings_10",
+            "type": "competition",
+            "n_workers": 5,
+            "savings": 10
+        },
+        {
+            "name": "two_workers_savings_20",
+            "type": "competition",
+            "n_workers": 2,
+            "savings": 20
+        },
+        {
+            "name": "five_workers_savings_20",
+            "type": "competition",
+            "n_workers": 5,
+            "savings": 20
+        },
+        {
+            "name": "two_workers_savings_30",
+            "type": "competition",
+            "n_workers": 2,
+            "savings": 30
+        },
+        {
+            "name": "five_workers_savings_30",
+            "type": "competition",
+            "n_workers": 5,
+            "savings": 30
+        }
+    ],
+    "total_runs": 90,
+    "episodes_per_run": 10000
+}

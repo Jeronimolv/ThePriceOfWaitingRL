@@ -16,3 +16,13 @@ venv/
 
 # Environment variables
 .env
+
+# Individual robustness runs
+results/robustness_*/
+models/robustness_*/
+
+# Robustness test runs
+results/financial_robustness_test_*/
+
+# Local documentation
+docs/
