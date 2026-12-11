@@ -1,7 +1,7 @@
 import csv
 from pathlib import Path
 from statistics import mean, stdev
-
+from math import sqrt
 
 RESULTS_DIR = Path("results")
 
@@ -38,7 +38,24 @@ def save_csv(path, rows):
 
 
 def calculate_statistics(values):
-    return {"mean": mean(values),  "std": stdev(values)}
+    n = len(values)
+    assert n == 10, "Expected 10 independent seeds"
+
+    average = mean(values)
+    standard_deviation = stdev(values)
+
+    # 95% confidence level
+    t_critical = 2.262157
+
+    standard_error = standard_deviation / sqrt(n)
+    margin = t_critical * standard_error
+
+    return {
+        "mean": average,
+        "std": standard_deviation,
+        "ci95_lower": average - margin,
+        "ci95_upper": average + margin
+    }
 
 
 def analyze_market(rows):
